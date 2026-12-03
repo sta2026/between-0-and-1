@@ -1,30 +1,8 @@
-# between-0-and-1
-0과 1 사이에서 탐구하며 기록하는 학습 공간
-# 👋 안녕하세요, sta2026입니다
+# 0과 1 사이
 
-## 🎓 전공
-- 서경대학교 전자컴퓨터공학과
+궁금한 게 생기면 코드로 만들어 봅니다. [작업 노트 열기](https://sta2026.github.io/python---study/notebook/)
 
-## 📚 현재 공부 중
-- Python 기초 문법
-- 알고리즘 문제 풀이 준비
-- Git / GitHub 활용
+## 다시 펼쳐 볼 작업
 
-## 🎯 목표
-- AI 소프트웨어 엔지니어
-- AI 데이터 엔지니어 진로 탐색 중
-- 2026년까지 꾸준한 잔디 유지
-
-## 🛠 사용 기술
-### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sta2026&show_icons=true&theme=radical&v=1)
-
-## 💻 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sta2026&layout=compact&theme=radical&v=1)
-
-
+- [파이썬 실험](https://github.com/sta2026/python---study) — 아홉 가지 설정으로 선형 회귀를 학습하고 검증 오차와 최종 오차를 비교합니다.
+- [잿빛 옥상](https://sta2026.github.io/python---study/) — 열두 장면의 무음 영상시입니다. [렌더링 코드](https://github.com/sta2026/python---study/tree/poetry-film/poetry-film)에서 장면과 자막을 살펴볼 수 있습니다.
